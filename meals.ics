@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
 UID:dinner-2026-10-18@meal-calendar.bradfordholden.github.io
-DTSTAMP:20261115T175221Z
+DTSTAMP:20261128T141116Z
 DTSTART:20261018T213000Z
 DTEND:20261018T223000Z
 SUMMARY:Dinner: Slow-cooker turkey chili (double batch)
@@ -22,7 +22,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:start-2026-10-18@meal-calendar.bradfordholden.github.io
-DTSTAMP:20261115T175221Z
+DTSTAMP:20261128T141116Z
 DTSTART:20261018T164500Z
 DTEND:20261018T170000Z
 SUMMARY:Start dinner: Slow-cooker turkey chili (double batch)
@@ -33,7 +33,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dinner-2026-10-19@meal-calendar.bradfordholden.github.io
-DTSTAMP:20261115T175221Z
+DTSTAMP:20261128T141116Z
 DTSTART:20261019T213000Z
 DTEND:20261019T223000Z
 SUMMARY:Dinner: Sheet-pan chicken fajitas
@@ -47,7 +47,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dinner-2026-10-20@meal-calendar.bradfordholden.github.io
-DTSTAMP:20261115T175221Z
+DTSTAMP:20261128T141116Z
 DTSTART:20261020T213000Z
 DTEND:20261020T223000Z
 SUMMARY:Dinner: Protein pasta with Rao's and ground beef\, roasted broccoli
@@ -59,7 +59,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dinner-2026-10-21@meal-calendar.bradfordholden.github.io
-DTSTAMP:20261115T175221Z
+DTSTAMP:20261128T141116Z
 DTSTART:20261021T213000Z
 DTEND:20261021T223000Z
 SUMMARY:Dinner: Blackened salmon rice bowls
@@ -71,7 +71,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dinner-2026-10-22@meal-calendar.bradfordholden.github.io
-DTSTAMP:20261115T175221Z
+DTSTAMP:20261128T141116Z
 DTSTART:20261022T213000Z
 DTEND:20261022T223000Z
 SUMMARY:Dinner: Butter chicken with spinach over rice
@@ -84,7 +84,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dinner-2026-10-25@meal-calendar.bradfordholden.github.io
-DTSTAMP:20261115T175221Z
+DTSTAMP:20261128T141116Z
 DTSTART:20261025T213000Z
 DTEND:20261025T223000Z
 SUMMARY:Dinner: Slow cooker Thai peanut chicken with sweet potatoes over ri
@@ -98,7 +98,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:start-2026-10-25@meal-calendar.bradfordholden.github.io
-DTSTAMP:20261115T175221Z
+DTSTAMP:20261128T141116Z
 DTSTART:20261025T173000Z
 DTEND:20261025T174500Z
 SUMMARY:Start dinner: Slow cooker Thai peanut chicken with sweet potatoes o
@@ -110,7 +110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dinner-2026-10-26@meal-calendar.bradfordholden.github.io
-DTSTAMP:20261115T175221Z
+DTSTAMP:20261128T141116Z
 DTSTART:20261026T213000Z
 DTEND:20261026T223000Z
 SUMMARY:Dinner: Flank steak rice bowls with Japanese BBQ sauce and roasted 
@@ -124,7 +124,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dinner-2026-10-27@meal-calendar.bradfordholden.github.io
-DTSTAMP:20261115T175221Z
+DTSTAMP:20261128T141116Z
 DTSTART:20261027T213000Z
 DTEND:20261027T223000Z
 SUMMARY:Dinner: Creamy Tuscan salmon with spinach\, rice and green beans
@@ -138,7 +138,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dinner-2026-10-28@meal-calendar.bradfordholden.github.io
-DTSTAMP:20261115T175221Z
+DTSTAMP:20261128T141116Z
 DTSTART:20261028T213000Z
 DTEND:20261028T223000Z
 SUMMARY:Dinner: Pre-made crock pot beef meal
@@ -149,7 +149,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dinner-2026-10-29@meal-calendar.bradfordholden.github.io
-DTSTAMP:20261115T175221Z
+DTSTAMP:20261128T141116Z
 DTSTART:20261029T213000Z
 DTEND:20261029T223000Z
 SUMMARY:Dinner: Chicken noodle soup
@@ -162,7 +162,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dinner-2026-11-01@meal-calendar.bradfordholden.github.io
-DTSTAMP:20261115T175221Z
+DTSTAMP:20261128T141116Z
 DTSTART:20261101T223000Z
 DTEND:20261101T233000Z
 SUMMARY:Dinner: Thai yellow chicken curry over jasmine rice
@@ -177,7 +177,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dinner-2026-11-02@meal-calendar.bradfordholden.github.io
-DTSTAMP:20261115T175221Z
+DTSTAMP:20261128T141116Z
 DTSTART:20261102T223000Z
 DTEND:20261102T233000Z
 SUMMARY:Dinner: Goodles mac and cheese with meatballs\, green beans
@@ -190,7 +190,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dinner-2026-11-04@meal-calendar.bradfordholden.github.io
-DTSTAMP:20261115T175221Z
+DTSTAMP:20261128T141116Z
 DTSTART:20261104T223000Z
 DTEND:20261104T233000Z
 SUMMARY:Dinner: Korean ground beef rice bowls with steamed broccoli
@@ -203,7 +203,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dinner-2026-11-05@meal-calendar.bradfordholden.github.io
-DTSTAMP:20261115T175221Z
+DTSTAMP:20261128T141116Z
 DTSTART:20261105T223000Z
 DTEND:20261105T233000Z
 SUMMARY:Dinner: Slow cooker salsa chicken bowls with black beans and corn
@@ -217,7 +217,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:start-2026-11-05@meal-calendar.bradfordholden.github.io
-DTSTAMP:20261115T175221Z
+DTSTAMP:20261128T141116Z
 DTSTART:20261105T140000Z
 DTEND:20261105T141500Z
 SUMMARY:Start dinner: Slow cooker salsa chicken bowls with black beans and 
@@ -230,7 +230,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dinner-2026-11-08@meal-calendar.bradfordholden.github.io
-DTSTAMP:20261115T175221Z
+DTSTAMP:20261128T141116Z
 DTSTART:20261108T223000Z
 DTEND:20261108T233000Z
 SUMMARY:Dinner: Crock pot beef stew
@@ -244,7 +244,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:start-2026-11-08@meal-calendar.bradfordholden.github.io
-DTSTAMP:20261115T175221Z
+DTSTAMP:20261128T141116Z
 DTSTART:20261108T133000Z
 DTEND:20261108T134500Z
 SUMMARY:Start dinner: Crock pot beef stew
@@ -256,7 +256,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dinner-2026-11-09@meal-calendar.bradfordholden.github.io
-DTSTAMP:20261115T175221Z
+DTSTAMP:20261128T141116Z
 DTSTART:20261109T223000Z
 DTEND:20261109T233000Z
 SUMMARY:Dinner: Blackened salmon rice bowls
@@ -270,7 +270,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dinner-2026-11-12@meal-calendar.bradfordholden.github.io
-DTSTAMP:20261115T175221Z
+DTSTAMP:20261128T141116Z
 DTSTART:20261112T223000Z
 DTEND:20261112T233000Z
 SUMMARY:Dinner: Teriyaki chicken stir fry over rice
@@ -285,7 +285,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dinner-2026-11-13@meal-calendar.bradfordholden.github.io
-DTSTAMP:20261115T175221Z
+DTSTAMP:20261128T141116Z
 DTSTART:20261113T223000Z
 DTEND:20261113T233000Z
 SUMMARY:Dinner: Sheet pan chicken and green beans with lemon feta
@@ -300,7 +300,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dinner-2026-11-14@meal-calendar.bradfordholden.github.io
-DTSTAMP:20261115T175221Z
+DTSTAMP:20261128T141116Z
 DTSTART:20261114T223000Z
 DTEND:20261114T233000Z
 SUMMARY:Dinner: Protein pasta with Rao's and ground beef\, roasted broccoli
@@ -313,7 +313,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dinner-2026-11-15@meal-calendar.bradfordholden.github.io
-DTSTAMP:20261115T175221Z
+DTSTAMP:20261128T141116Z
 DTSTART:20261115T223000Z
 DTEND:20261115T233000Z
 SUMMARY:Dinner: Sweet potato shepherd's pie with beef and corn
@@ -329,7 +329,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dinner-2026-11-16@meal-calendar.bradfordholden.github.io
-DTSTAMP:20261115T175221Z
+DTSTAMP:20261128T141116Z
 DTSTART:20261116T223000Z
 DTEND:20261116T233000Z
 SUMMARY:Dinner: Slow cooker chicken and sausage jambalaya
@@ -344,7 +344,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:start-2026-11-16@meal-calendar.bradfordholden.github.io
-DTSTAMP:20261115T175221Z
+DTSTAMP:20261128T141116Z
 DTSTART:20261116T140000Z
 DTEND:20261116T141500Z
 SUMMARY:Start dinner: Slow cooker chicken and sausage jambalaya
@@ -358,7 +358,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dinner-2026-11-17@meal-calendar.bradfordholden.github.io
-DTSTAMP:20261115T175221Z
+DTSTAMP:20261128T141116Z
 DTSTART:20261117T223000Z
 DTEND:20261117T233000Z
 SUMMARY:Dinner: One-pot chicken broccoli ziti
@@ -373,7 +373,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dinner-2026-11-18@meal-calendar.bradfordholden.github.io
-DTSTAMP:20261115T175221Z
+DTSTAMP:20261128T141116Z
 DTSTART:20261118T223000Z
 DTEND:20261118T233000Z
 SUMMARY:Dinner: Ground beef rice bowls with Japanese BBQ sauce and roasted 
@@ -388,7 +388,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dinner-2026-11-19@meal-calendar.bradfordholden.github.io
-DTSTAMP:20261115T175221Z
+DTSTAMP:20261128T141116Z
 DTSTART:20261119T223000Z
 DTEND:20261119T233000Z
 SUMMARY:Dinner: Goodles mac and cheese with meatballs\, buttered corn
@@ -398,6 +398,109 @@ DESCRIPTION:Recipe: https://bradfordholden.github.io/meal-calendar/r/goodle
  )
 URL:https://bradfordholden.github.io/meal-calendar/r/goodles-mac-meatballs-
  corn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dinner-2026-11-29@meal-calendar.bradfordholden.github.io
+DTSTAMP:20261128T141116Z
+DTSTART:20261129T223000Z
+DTEND:20261129T233000Z
+SUMMARY:Dinner: Freezer prep: baked chicken thighs with Thanksgiving sides\
+ , plus plain baked sweet potatoes
+DESCRIPTION:Recipe: https://bradfordholden.github.io/meal-calendar/r/freeze
+ r-baked-chicken-thighs/\nFreezer prep\, about 90 min mostly hands-off: pla
+ in sweet potatoes in the oven first (45 to 60 min at 425)\, thighs on 2 sh
+ eet pans for the last 25 min\, then slice and pack 11 containers with grav
+ y and the Thanksgiving sides. Move the round tip roast to the fridge by to
+ day if it isn't already.\nPrep about 20 min / Cook about 60 min (sweet pot
+ atoes)\, thighs 20 to 25 min\nOriginal: https://www.wellplated.com/baked-c
+ hicken-thighs/
+URL:https://bradfordholden.github.io/meal-calendar/r/freezer-baked-chicken-
+ thighs/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dinner-2026-11-30@meal-calendar.bradfordholden.github.io
+DTSTAMP:20261128T141116Z
+DTSTART:20261130T223000Z
+DTEND:20261130T233000Z
+SUMMARY:Dinner: Crockpot pot roast with carrots\, celery and potatoes
+DESCRIPTION:Recipe: https://bradfordholden.github.io/meal-calendar/r/crockp
+ ot-round-tip-roast/\nStart the crock pot by 9:00 am on low (about 12 min: 
+ chop the carrots\, celery and onion\, everything goes straight in). At din
+ ner about 10 min: thicken the gravy\, slice the roast.\nPrep about 12 min 
+ in the morning\, 10 min at dinner / Cook 8 hours on low\nOriginal: https:/
+ /www.wellplated.com/crockpot-roast-recipe/
+URL:https://bradfordholden.github.io/meal-calendar/r/crockpot-round-tip-roa
+ st/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:start-2026-11-30@meal-calendar.bradfordholden.github.io
+DTSTAMP:20261128T141116Z
+DTSTART:20261130T140000Z
+DTEND:20261130T141500Z
+SUMMARY:Start dinner: Crockpot pot roast with carrots\, celery and potatoes
+DESCRIPTION:Start the crock pot by 9:00 am on low (about 12 min: chop the c
+ arrots\, celery and onion\, everything goes straight in). At dinner about 
+ 10 min: thicken the gravy\, slice the roast.\nRecipe: https://bradfordhold
+ en.github.io/meal-calendar/r/crockpot-round-tip-roast/
+URL:https://bradfordholden.github.io/meal-calendar/r/crockpot-round-tip-roa
+ st/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dinner-2026-12-01@meal-calendar.bradfordholden.github.io
+DTSTAMP:20261128T141116Z
+DTSTART:20261201T223000Z
+DTEND:20261201T233000Z
+SUMMARY:Dinner: Blackened salmon rice bowls with baked sweet potato
+DESCRIPTION:Recipe: https://bradfordholden.github.io/meal-calendar/r/blacke
+ ned-salmon-bowls-sweet-potato/\nAbout 40 min\, mostly hands-off: rice cook
+ er first\, salmon in the oven\, warm Sunday's sweet potatoes. Move the sal
+ mon to the fridge Monday night if frozen.\nPrep 10 min / Cook 20 min
+URL:https://bradfordholden.github.io/meal-calendar/r/blackened-salmon-bowls
+ -sweet-potato/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dinner-2026-12-02@meal-calendar.bradfordholden.github.io
+DTSTAMP:20261128T141116Z
+DTSTART:20261202T223000Z
+DTEND:20261202T233000Z
+SUMMARY:Dinner: Protein pasta with Rao's and ground beef\, steamed broccoli
+DESCRIPTION:Recipe: https://bradfordholden.github.io/meal-calendar/r/protei
+ n-pasta-raos-beef-steamed-broccoli/\nAbout 35 min: pasta\, beef and Rao's\
+ , broccoli in the microwave. Move 2.5 lb ground beef to the fridge Tuesday
+  night if frozen.\nPrep 10 min / Cook 25 min
+URL:https://bradfordholden.github.io/meal-calendar/r/protein-pasta-raos-bee
+ f-steamed-broccoli/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dinner-2026-12-03@meal-calendar.bradfordholden.github.io
+DTSTAMP:20261128T141116Z
+DTSTART:20261203T223000Z
+DTEND:20261203T233000Z
+SUMMARY:Dinner: Pre-made crockpot chicken meal
+DESCRIPTION:Recipe: https://bradfordholden.github.io/meal-calendar/r/premad
+ e-crockpot-chicken/\nStart the pre-made crockpot chicken meal by noon. Sti
+ r in the 8 oz cream cheese at the end.
+URL:https://bradfordholden.github.io/meal-calendar/r/premade-crockpot-chick
+ en/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:start-2026-12-03@meal-calendar.bradfordholden.github.io
+DTSTAMP:20261128T141116Z
+DTSTART:20261203T170000Z
+DTEND:20261203T171500Z
+SUMMARY:Start dinner: Pre-made crockpot chicken meal
+DESCRIPTION:Start the pre-made crockpot chicken meal by noon. Stir in the 8
+  oz cream cheese at the end.\nRecipe: https://bradfordholden.github.io/mea
+ l-calendar/r/premade-crockpot-chicken/
+URL:https://bradfordholden.github.io/meal-calendar/r/premade-crockpot-chick
+ en/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
